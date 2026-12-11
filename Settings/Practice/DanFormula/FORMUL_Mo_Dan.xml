@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DanFormulas>
+    <List>
+        <Dan Name="FORMUL_SE_MO_DAN_ZhuJi">
+            <SuccessRate>0</SuccessRate>
+            <ItemName>SE_MO_DAN_ZhuJi</ItemName>
+            <Level>1</Level>
+            <Count>1</Count>
+        </Dan>
+        <Dan Name="FORMUL_SE_MO_DAN_HuaDao">
+            <SuccessRate>1</SuccessRate>
+            <ItemName>SE_MO_DAN_HuaDao</ItemName>
+            <Level>1</Level>
+            <Count>10</Count>
+        </Dan>
+        <Dan Name="FORMUL_SE_MO_DAN_XiaoZaoHuaDan">
+            <SuccessRate>1</SuccessRate>
+            <ItemName>SE_MO_DAN_XiaoZaoHuaDan</ItemName>
+            <Level>1</Level>
+            <Count>1</Count>
+        </Dan>
+        <Dan Name="FORMUL_SE_MO_DAN_XuJing">
+            <SuccessRate>1</SuccessRate>
+            <ItemName>SE_MO_DAN_XuJing</ItemName>
+            <Level>1</Level>
+            <Count>1</Count>
+        </Dan>
+        <Dan Name="FORMUL_SE_MO_DAN_JinJing">
+            <SuccessRate>1</SuccessRate>
+            <ItemName>SE_MO_DAN_JinJing</ItemName>
+            <Level>1</Level>
+            <Count>1</Count>
+        </Dan>
+        <Dan Name="FORMUL_SE_MO_DAN_MuJing">
+            <SuccessRate>1</SuccessRate>
+            <ItemName>SE_MO_DAN_MuJing</ItemName>
+            <Level>1</Level>
+            <Count>1</Count>
+        </Dan>
+        <Dan Name="FORMUL_SE_MO_DAN_ShuiJing">
+            <SuccessRate>1</SuccessRate>
+            <ItemName>SE_MO_DAN_ShuiJing</ItemName>
+            <Level>1</Level>
+            <Count>1</Count>
+        </Dan>
+        <Dan Name="FORMUL_SE_MO_DAN_HuoJing">
+            <SuccessRate>1</SuccessRate>
+            <ItemName>SE_MO_DAN_HuoJing</ItemName>
+            <Level>1</Level>
+            <Count>1</Count>
+        </Dan>
+        <Dan Name="FORMUL_SE_MO_DAN_TuJing">
+            <SuccessRate>1</SuccessRate>
+            <ItemName>SE_MO_DAN_TuJing</ItemName>
+            <Level>1</Level>
+            <Count>1</Count>
+        </Dan>
+    </List>
+</DanFormulas>

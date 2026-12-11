@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThingDefs>
+    <List>
+        <ThingDef Type="Item" Name="SE_MO_EQUIP_FaJian" Parent="WanJie_KnifeBase">
+            <ThingName>法剑</ThingName>
+            <TexPath>res/Sprs/object/object_weaponjian01</TexPath>
+            <Desc>墨者所传承的法剑。</Desc>
+            <Rate>9</Rate>
+            <Beauty>12</Beauty>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Weapon">
+                <FabaoSuffix>剑</FabaoSuffix>
+                <PhysicalLables>
+                    <li>Sharp</li>
+                    <li>Smooth2</li>
+                    <li>Light2</li>
+                    <li>SmallThing</li>
+                    <li>GreatThing_Attack</li>
+                    <li>GreatThing_Attack</li>
+                </PhysicalLables>
+                <BeMade>
+                    <WorkToMake>600</WorkToMake>
+                    <Quality>0</Quality>
+                    <ArtDesc></ArtDesc>
+                    <StuffCategories>
+                        <Stuff name = "MetalBlock"/>
+                        <Stuff name = "RockBlock"/>
+                        <Stuff name = "WoodBlock"/>
+                    </StuffCategories>
+                    <CostStuffCount>5</CostStuffCount>
+                    <CostItems>
+                        <Item name = "Item_RoughWoodBlock" count = "1"/>
+                        <Item name = "Item_Water" count = "100"/>
+                        <Item name="Item_LingCrystal" count="1" />
+                        <Item name="Item_MonsterBlood" count="2" />
+                    </CostItems>
+                </BeMade>
+                <Equip>
+                    <Damage>12</Damage>
+                    <AttackSpeed>3</AttackSpeed>
+                    <AttackRange>20</AttackRange>
+                    <AtkDamage>
+                        <li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+                        <li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+                        <li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+                    </AtkDamage>
+                    <AtkAnis>
+                        <li Name="LJpugong1" HitPoint="11"/>
+                        <li Name="LJpugong2" HitPoint="9"/>
+                        <li Name="LJpugong3" HitPoint="15"/>
+                        <li Name="LJpugong4" HitPoint="9"/>
+                    </AtkAnis>
+                    <WeaponKind>Sword</WeaponKind>
+                    <ModPath>Mod/Prop/Weapon/weapon_jian2</ModPath>
+                </Equip>
+            </Item>
+            <ProduceMode>
+                <ProduceBuildings>
+                <li>
+                    <Building>WeaponMaker</Building>
+                    <Count>1</Count>
+                </li>
+                </ProduceBuildings>
+            </ProduceMode>
+        </ThingDef>
+        <ThingDef Type="Item" Name="SE_MO_EQUIP_FaYi" Parent="WanJie_ClothesBase">
+            <ThingName>法衣</ThingName>
+            <TexPath>res/Sprs/object/object_huafushangyi01</TexPath>
+            <Desc>墨者所传承的法衣，具有清心恒温护预之效。</Desc>
+            <Rate>9</Rate>
+            <Beauty>12</Beauty>
+            <Color>FFFFFFFF</Color>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Clothes">
+                <BeMade>
+                    <CostStuffCount>32</CostStuffCount>
+                    <CostItems>
+                        <Item name="Item_LingCrystal" count="3" />
+                        <Item name="Item_MonsterBlood" count="2" />
+                        <Item name="Item_SpellPaperLv3" count="10" />
+                    </CostItems>
+                    <StuffCategories>
+                        <Stuff name="Cloth" />
+                        <Stuff name="Leather" />
+                    </StuffCategories>
+                </BeMade>
+                <Equip>
+                    <ModelID>8</ModelID>
+                    <ArmorLingShield>1</ArmorLingShield>
+                    <TemperatureMaxAdd>100</TemperatureMaxAdd>
+                    <TemperatureMinAdd>-50</TemperatureMinAdd>
+                    <Modifier>MODIFIERS_SE_MO_FaYi</Modifier>
+                </Equip>
+            </Item>
+            <ProduceMode>
+                <ProduceBuildings>
+                <li>
+                    <Building>TailorTable</Building>
+                    <Count>1</Count>
+                </li>
+                </ProduceBuildings>
+            </ProduceMode>
+        </ThingDef>
+        <ThingDef Type="Item" Name="SE_MO_EQUIP_FaKu" Parent="WanJie_TrousersBase">
+            <ThingName>法裤</ThingName>
+            <TexPath>res/Sprs/object/object_huafukuzi01</TexPath>
+            <Desc>墨者所传承的法裤，具有清心恒温护预之效。</Desc>
+            <Rate>9</Rate>
+            <Beauty>12</Beauty>
+            <Color>FFFFFFFF</Color>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Trousers">
+                <BeMade>
+                    <CostStuffCount>32</CostStuffCount>
+                    <CostItems>
+                        <Item name="Item_LingCrystal" count="3" />
+                        <Item name="Item_MonsterBlood" count="2" />
+                        <Item name="Item_SpellPaperLv3" count="10" />
+                    </CostItems>
+                    <StuffCategories>
+                        <Stuff name="Leather" />
+                        <Stuff name="Cloth" />
+                    </StuffCategories>
+                </BeMade>
+                <Equip>
+                    <ModelID>8</ModelID>
+                    <ArmorLingShield>1</ArmorLingShield>
+                    <TemperatureMaxAdd>100</TemperatureMaxAdd>
+                    <TemperatureMinAdd>-50</TemperatureMinAdd>
+                    <Modifier>MODIFIERS_SE_MO_FaKu</Modifier>
+                </Equip>
+            </Item>
+            <CostStuffCount>32</CostStuffCount>
+            <ProduceMode>
+                <ProduceBuildings>
+                <li>
+                    <Building>TailorTable</Building>
+                    <Count>1</Count>
+                </li>
+                </ProduceBuildings>
+            </ProduceMode>
+        </ThingDef>
+    </List>
+</ThingDefs>

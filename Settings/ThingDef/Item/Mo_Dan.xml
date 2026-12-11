@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ThingDefs>
+    <List>
+        <!--小造化丹-->
+        <ThingDef Type="Item" Name="SE_MO_DAN_XiaoZaoHuaDan" Parent="WanJie_DanBase">
+            <ThingName>小造化丹</ThingName>
+            <TexPath>res/Sprs/object/object_HULUdanyao01</TexPath>
+            <Desc>小造化丹是墨者丹师在深入研究造化神丹后所创造的丹药，比起造化神丹弱了几分神韵，但是也仅此而已。</Desc>
+            <Rate>8</Rate>                  <!--品阶-->
+            <Beauty>5</Beauty>              <!--美观-->
+            <ElementKind>Tu</ElementKind>   <!--五行属性-->
+            <Element>
+                <Kind>Tu</Kind>
+                <Value>5</Value>
+            </Element>
+            <Color>ffff33</Color>           <!--颜色-->
+            <Light>
+                <Color>ffff33</Color>
+            </Light>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Dan">
+                <Prices>                    <!--价格-->
+                    <TalkType>1</TalkType>
+                    <BaseCount>1</BaseCount>
+                    <li PriceTag="School">                          <!--门派价格-->
+                        <BuyPrice Value="5000" />    
+                        <SalePrice Value="100" FriendPoint="2"/>
+                    </li>
+                    <li PriceTag="Trade">                           <!--行商价格-->
+                        <BuyPrice Value="5000" />
+                        <SalePrice Value="1000" />
+                    </li>
+                </Prices>
+                <BeMade>
+                    <WorkToMake>800</WorkToMake>
+                    <CostItems>
+                        <Item name="Item_LingCrystal" count="100" />
+                    </CostItems>
+                </BeMade>
+                <Elixir>
+                    <RecoveryLable>                                 <!--治愈标签(能够治疗的伤害类型?)-->
+                        <li>Dfood</li>                              <!--(食物)中毒-->
+                        <li>None</li>                               <!--无-->
+                        <li>OldScar</li>                            <!--老伤疤-->
+                        <li>Jin</li>                                <!--金-->
+                        <li>Mu</li>                                 <!--木-->
+                        <li>Shui</li>                               <!--水-->
+                        <li>Huo</li>                                <!--火-->
+                        <li>Tu</li>                                 <!--土-->
+                        <li>Ling</li>                               <!--灵-->
+                    </RecoveryLable>
+                    <RecoveryValue>1000</RecoveryValue>             <!--回复值-->
+                    <RecoveryDuration>0.2</RecoveryDuration>       <!--治愈作用(生效/耗费)时间-->
+                </Elixir>
+            </Item>
+            <ProduceMode>
+                <Learn>1</Learn>
+                <Esotericas>
+                    <li>SE_MO_BOOK_DanShu</li>
+                </Esotericas>
+                <DanFormula>FORMUL_SE_MO_DAN_XiaoZaoHuaDan</DanFormula>
+            </ProduceMode>
+        </ThingDef>
+        <!--虚晶-->
+        <ThingDef Type="Item" Name="SE_MO_DAN_XuJing" Parent="WanJie_DanBase">
+            <ThingName>虚晶</ThingName>
+            <TexPath>res/Sprs/object/object_lingjing01</TexPath>
+            <Desc>一种使用秘法炼制的高品阶丹药。\n此丹不能服用，但或许有其他意料之外的用处......</Desc>
+            <Rate>12</Rate>
+            <Beauty>12</Beauty>
+            <Color>003366</Color>
+            <Light>
+                <Color>003366</Color>
+            </Light>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Dan">
+                <BeMade>
+                    <WorkToMake>600</WorkToMake>
+                    <CostItems>
+                        <Item name="Item_LingCrystal" count="15" />
+                        <Item name="Item_MonsterBlood" count="3" />
+                    </CostItems>
+                </BeMade>
+            </Item>
+            <Ling>
+                <AddionLing>150</AddionLing>
+            </Ling>
+            <ProduceMode>
+                <Learn>1</Learn>
+                <Esotericas>
+                    <li>SE_MO_BOOK_DanShu</li>
+                </Esotericas>
+                <DanFormula>FORMUL_SE_MO_DAN_XuJing</DanFormula>
+            </ProduceMode>
+        </ThingDef>
+        <!--金晶-->
+        <ThingDef Type="Item" Name="SE_MO_DAN_JinJing" Parent="WanJie_DanBase">
+            <ThingName>金晶</ThingName>
+            <TexPath>res/Sprs/object/object_jiebaidalin01</TexPath>
+            <Desc>一种使用秘法炼制的高品阶丹药。但好像出了一点差错，似乎有别于其他几种同类丹药。\n此丹不能服用，但或许有其他意料之外的用处......</Desc>
+            <Rate>12</Rate>
+            <Beauty>12</Beauty>
+            <ElementKind>Jin</ElementKind>
+            <Element>
+                <Kind>Jin</Kind>
+                <Value>8</Value>
+            </Element>
+            <Color>ffff99</Color>
+            <Light>
+                <Color>ffff99</Color>
+            </Light>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Dan">
+                <BeMade>
+                    <WorkToMake>600</WorkToMake>
+                    <CostItems>
+                        <Item name="Item_LingCrystal" count="10" />
+                        <Item name="Item_MonsterBlood" count="2" />
+                        <Item name="Item_DarksteelRock" count="1" />
+                    </CostItems>
+                </BeMade>
+            </Item>
+            <Ling>
+                <AddionLing>150</AddionLing>
+            </Ling>
+            <ProduceMode>
+                <Learn>1</Learn>
+                <Esotericas>
+                    <li>SE_MO_BOOK_DanShu</li>
+                </Esotericas>
+                <DanFormula>FORMUL_SE_MO_DAN_JinJing</DanFormula>
+            </ProduceMode>
+        </ThingDef>
+        <!--木晶-->
+        <ThingDef Type="Item" Name="SE_MO_DAN_MuJing" Parent="WanJie_DanBase">
+            <ThingName>木晶</ThingName>
+            <TexPath>res/Sprs/object/object_lingjing01</TexPath>
+            <Desc>一种使用秘法炼制的高品阶丹药。\n此丹不能服用，但或许有其他意料之外的用处......</Desc>
+            <Rate>12</Rate>
+            <Beauty>12</Beauty>
+            <ElementKind>Mu</ElementKind>
+            <Element>
+                <Kind>Mu</Kind>
+                <Value>8</Value>
+            </Element>
+            <Color>009900</Color>
+            <Light>
+                <Color>009900</Color>
+            </Light>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Dan">
+                <BeMade>
+                    <WorkToMake>600</WorkToMake>
+                    <CostItems>
+                        <Item name="Item_LingCrystal" count="10" />
+                        <Item name="Item_MonsterBlood" count="2" />
+                        <Item name="Item_HardWood" count="3" />
+                    </CostItems>
+                </BeMade>
+            </Item>
+            <Ling>
+                <AddionLing>150</AddionLing>
+            </Ling>
+            <ProduceMode>
+                <Learn>1</Learn>
+                <Esotericas>
+                    <li>SE_MO_BOOK_DanShu</li>
+                </Esotericas>
+                <DanFormula>FORMUL_SE_MO_DAN_MuJing</DanFormula>
+            </ProduceMode>
+        </ThingDef>
+        <!--水晶-->
+        <ThingDef Type="Item" Name="SE_MO_DAN_ShuiJing" Parent="WanJie_DanBase">
+            <ThingName>水晶</ThingName>
+            <TexPath>res/Sprs/object/object_lingjing01</TexPath>
+            <Desc>一种使用秘法炼制的高品阶丹药。\n此丹不能服用，但或许有其他意料之外的用处......</Desc>
+            <Rate>12</Rate>
+            <Beauty>12</Beauty>
+            <ElementKind>Shui</ElementKind>
+            <Element>
+                <Kind>Shui</Kind>
+                <Value>8</Value>
+            </Element>
+            <Color>33ccff</Color>
+            <Light>
+                <Color>33ccff</Color>
+            </Light>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Dan">
+                <BeMade>
+                    <WorkToMake>600</WorkToMake>
+                    <CostItems>
+                        <Item name="Item_LingCrystal" count="15" />
+                        <Item name="Item_MonsterBlood" count="1" />
+                        <Item name="Item_SilverGrit" count="60" />
+                    </CostItems>
+                </BeMade>
+            </Item>
+            <Ling>
+                <AddionLing>150</AddionLing>
+            </Ling>
+            <ProduceMode>
+                <Learn>1</Learn>
+                <Esotericas>
+                    <li>SE_MO_BOOK_DanShu</li>
+                </Esotericas>
+                <DanFormula>FORMUL_SE_MO_DAN_ShuiJing</DanFormula>
+            </ProduceMode>
+        </ThingDef>
+        <!--火晶-->
+        <ThingDef Type="Item" Name="SE_MO_DAN_HuoJing" Parent="WanJie_DanBase">
+            <ThingName>火晶</ThingName>
+            <TexPath>res/Sprs/object/object_lingjing01</TexPath>
+            <Desc>一种使用秘法炼制的高品阶丹药。\n此丹不能服用，但或许有其他意料之外的用处......</Desc>
+            <Rate>12</Rate>
+            <Beauty>12</Beauty>
+            <ElementKind>Huo</ElementKind>
+            <Element>
+                <Kind>Huo</Kind>
+                <Value>8</Value>
+            </Element>
+            <Color>ff0000</Color>
+            <Light>
+                <Color>ff0000</Color>
+            </Light>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Dan">
+                <BeMade>
+                    <WorkToMake>600</WorkToMake>
+                    <CostItems>
+                        <Item name="Item_LingCrystal" count="5" />
+                        <Item name="Item_MonsterBlood" count="3" />
+                    </CostItems>
+                </BeMade>
+            </Item>
+            <Ling>
+                <AddionLing>150</AddionLing>
+            </Ling>
+            <ProduceMode>
+                <Learn>1</Learn>
+                <Esotericas>
+                    <li>SE_MO_BOOK_DanShu</li>
+                </Esotericas>
+                <DanFormula>FORMUL_SE_MO_DAN_HuoJing</DanFormula>
+            </ProduceMode>
+        </ThingDef>
+        <!--土晶-->
+        <ThingDef Type="Item" Name="SE_MO_DAN_TuJing" Parent="WanJie_DanBase">
+            <ThingName>土晶</ThingName>
+            <TexPath>res/Sprs/object/object_lingjing01</TexPath>
+            <Desc>一种使用秘法炼制的高品阶丹药。\n此丹不能服用，但或许有其他意料之外的用处......</Desc>
+            <Rate>12</Rate>
+            <Beauty>12</Beauty>
+            <ElementKind>Tu</ElementKind>
+            <Element>
+                <Kind>Tu</Kind>
+                <Value>8</Value>
+            </Element>
+            <Color>663333</Color>
+            <Light>
+                <Color>663333</Color>
+            </Light>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Dan">
+                <BeMade>
+                    <WorkToMake>600</WorkToMake>
+                    <CostItems>
+                        <Item name="Item_LingCrystal" count="10" />
+                        <Item name="Item_MonsterBlood" count="2" />
+                        <Item name="Item_JadeEssence" count="1" />
+                    </CostItems>
+                </BeMade>
+            </Item>
+            <Ling>
+                <AddionLing>150</AddionLing>
+            </Ling>
+            <ProduceMode>
+                <Learn>1</Learn>
+                <Esotericas>
+                    <li>SE_MO_BOOK_DanShu</li>
+                </Esotericas>
+                <DanFormula>FORMUL_SE_MO_DAN_TuJing</DanFormula>
+            </ProduceMode>
+        </ThingDef>
+        <!--筑基丹-->
+        <ThingDef Type="Item" Name="SE_MO_DAN_ZhuJi" Parent="WanJie_DanBase">
+            <ThingName>墨者筑基丹</ThingName>
+            <TexPath>res/Sprs/object/object_PINGdanyao02</TexPath>
+            <Desc>墨者丹师在深入研究筑基丹后所创造的丹药，较之于传统筑基丹效用更强，但是持续时间也更短。</Desc>
+            <Rate>6</Rate>
+            <Beauty>6</Beauty>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Dan">
+                <BeMade>
+                    <WorkToMake>200</WorkToMake>
+                    <CostItems>
+                        <Item name="Item_LingCrystal" count="10" />
+                    </CostItems>
+                </BeMade>
+                <Elixir>
+                    <ZhuJi>25000</ZhuJi>
+                    <Modifier>MODIFIERS_SE_MO_ZhuJi</Modifier>
+                    <DiscipleOnly>0</DiscipleOnly>
+                </Elixir>
+            </Item>
+            <ProduceMode>
+                <Learn>1</Learn>
+                <Esotericas>
+                    <li>SE_MO_BOOK_DanShu</li>
+                </Esotericas>
+                <DanFormula>FORMUL_SE_MO_DAN_Zhuji</DanFormula><!--丹方-->
+            </ProduceMode>
+        </ThingDef>
+        <!--化道丹-->
+        <ThingDef Type="Item" Name="SE_MO_DAN_HuaDao" Parent="WanJie_DanBase">
+            <ThingName>墨者化道丹</ThingName>
+            <TexPath>res/Sprs/object/object_jianwan01</TexPath>
+            <Desc>墨者丹师和道法深不可测的大能历时数十载所研究出丹药，可以暂时的打破已有的固化认知，化解道行。</Desc>
+            <Rate>1</Rate>
+            <Color>FFFFFFFF</Color>
+            <OtherWorld>1</OtherWorld>
+            <Item Lable="Dan" Kind="Consumable">
+                <BeMade>
+                    <WorkToMake>1200</WorkToMake>
+                    <CostItems>
+                        <Item name="Item_LingStone" count="100" />
+                    </CostItems>
+                </BeMade>
+                <Elixir>
+                    <Modifier>MODIFIERS_SE_MO_HuaDao</Modifier>
+                    <DiscipleOnly>1</DiscipleOnly><!--仅内门弟子可以使用-->
+                </Elixir>
+            </Item>
+            <Light>
+                <Color>62F8FFFF</Color>
+            </Light>
+            <ProduceMode>
+                <Businessman>1</Businessman>
+                <DropRate>0.2</DropRate>
+                <Learn>1</Learn>
+                <Esotericas>
+                    <li>SE_MO_BOOK_DanShu</li>
+                </Esotericas>
+                <DanFormula>FORMUL_SE_MO_DAN_HuaDao</DanFormula>
+            </ProduceMode>
+        </ThingDef>
+    </List>
+</ThingDefs>

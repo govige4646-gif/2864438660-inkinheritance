@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+    <List>
+        <Modifier Name="MODIFIERS_SE_MO_FaYi">
+            <DisplayName>法衣</DisplayName>
+            <MaxStack>1</MaxStack>
+            <Duration>-1</Duration>
+            <BaseFive>0,0,0,0,0</BaseFive>
+            <OtherWorld>1</OtherWorld>
+            <Sync>1</Sync>
+            <Skills>
+                <li Name="Barrier" Level="0" LevelOver="10" Type="2" />
+            </Skills>
+            <CustItemType>OtherEquip</CustItemType>
+        </Modifier>
+        <Modifier Name="MODIFIERS_SE_MO_FaKu">
+            <DisplayName>法库</DisplayName>
+            <MaxStack>1</MaxStack>
+            <Duration>-1</Duration>
+            <BaseFive>0,0,0,0,0</BaseFive>
+            <OtherWorld>1</OtherWorld>
+            <Sync>1</Sync>
+            <Skills>
+                <li Name="Barrier" Level="0" LevelOver="10" Type="2" />
+            </Skills>
+            <CustItemType>OtherEquip</CustItemType>
+        </Modifier>
+        <Modifier Name="MODIFIERS_SE_MO_ZhuJi">
+            <DisplayName>筑基</DisplayName>
+            <Desc>墨者筑基丹正在发挥作用。</Desc>
+            <MaxStack>1</MaxStack>
+            <Duration>600</Duration>
+            <BaseFive>10,10,10,10,10</BaseFive>
+            <OtherWorld>1</OtherWorld>
+            <Sync>1</Sync>
+            <Display>1</Display>
+            <Properties>
+                <li Name="PotentialOfBasepracticeAddValue" AddV="10" Type="1" />
+            </Properties>
+            <CustItemType>Dan</CustItemType>
+        </Modifier>
+        <Modifier Name="MODIFIERS_SE_MO_Medicine">
+            <DisplayName>丹</DisplayName>
+            <Desc>墨法炼丹，对于丹师有着极大的提升。</Desc>
+            <MaxStack>0</MaxStack>
+            <Duration>-1</Duration>
+            <BaseFive>0,0,0,0,0</BaseFive>
+            <OtherWorld>1</OtherWorld>
+            <Skills>
+                <li Name="Medicine" LevelOver="480" Type="2" /><!-- Name:炼器=Manual -->
+            </Skills>
+            <Properties>
+                <li Name="DanMake_YieldAddP" AddP="1000" Type="2" />
+            </Properties>
+            <CustItemType>Esoterica</CustItemType>
+        </Modifier>
+        <Modifier Name="MODIFIERS_SE_MO_HuaDao">
+            <DisplayName>化道</DisplayName>
+            <Desc>暂时的打破已有的固化认知，化解道行。</Desc>
+            <MaxStack>1</MaxStack>
+            <Duration>2400</Duration>
+            <BaseFive>0,0,0,0,0</BaseFive>
+            <OtherWorld>1</OtherWorld>
+            <Sync>1</Sync>
+            <Display>1</Display>
+            <Skills />
+            <Properties>
+                <li Name="AbilityLvAddV" AddV="-9999999" Type="1" />
+            </Properties>
+            <CustItemType>Dan</CustItemType>
+        </Modifier>
+    </List>
+</ModifierDefs>
